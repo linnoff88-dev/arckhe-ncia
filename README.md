@@ -48,4 +48,4 @@ O conteúdo foi extraído do canal ARCKHÉ AI.NCIA e **reescrito** em prosa did�
 
 ---
 
-Parte do ecossistema **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ncia)**.
+Parte do ecossistema **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ncia/)**.
