@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARCKHÉ AI.NCIA — o caderno do canal, virado curso — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-ncia/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.wrap li{margin:.4rem 0}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>ARCKHÉ AI.NCIA — o caderno do canal, virado curso</h1><p>Curso de leitura editorial montado a partir do canal de Telegram ARCKHÉ AI.NCIA:</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-ncia/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-ncia/guia/">Guia</a></div>
+<div class="wrap">
+<h1>ARCKHÉ AI.NCIA — o caderno do canal, virado curso</h1>
+<p>Curso de <strong>leitura editorial</strong> montado a partir do canal de Telegram <strong>ARCKHÉ AI.NCIA</strong>:</p>
+<p>27 tópicos reorganizados em 6 trilhas sobre a parte que a máquina não faz por você —</p>
+<p>atenção, percepção, hábito, persuasão e as habilidades humanas que seguem escassas.</p>
+<p>➡️ <strong>Abrir o curso:</strong> <a href="./curso/index.html"><code>curso/index.html</code></a> (a raiz redireciona para lá).</p>
+<h2>Trilhas</h2>
+<table>
+<tr><th>#</th><th>Trilha</th><th>Seções</th></tr>
+<tr><th>1</th><th>Neurociência da Atenção &amp; do Foco</th><th>6</th></tr>
+<tr><th>2</th><th>Percepção &amp; Autoconhecimento</th><th>5</th></tr>
+<tr><th>3</th><th>Hábitos, Motivação &amp; Determinação</th><th>5</th></tr>
+<tr><th>4</th><th>Habilidades &amp; Talentos do Futuro</th><th>3</th></tr>
+<tr><th>5</th><th>Persuasão &amp; Psicologia Viral</th><th>5</th></tr>
+<tr><th>6</th><th>Recursos do Canal</th><th>3</th></tr>
+</table>
+<p><strong>27 seções no total.</strong> Cada tópico do canal virou uma seção de leitura.</p>
+<h2>Formato</h2>
+<p>Feito no padrão <strong>formato-curso ARCKHÉ AI v3</strong> (reading-mode editorial): papel quente, tipografia</p>
+<p>serif (Spectral + Source Serif 4), um único acento, coluna de leitura com trilho de margem</p>
+<p>(sidenotes), progresso silencioso, temas papel/sépia/escuro e modo de legibilidade. Tudo</p>
+<p><strong>self-contained</strong> — HTML estático, sem build, sem backend; abre em <code>file://</code> ou em qualquer</p>
+<p>host estático (GitHub Pages / Vercel).</p>
+<pre>
+curso/
+├── index.html              landing (lista as trilhas)
+├── t1.html … t6.html       índices de trilha (cards dos módulos)
+├── t1-1.html … t6-1.html   10 módulos (páginas de leitura)
+└── assets/                 learn.css · learn.js (camada v3)
+</pre>
+<p>Estrutura de 3 níveis (Curso → Trilha → Módulo), com mapa de módulos na margem</p>
+<p>(<code>.rail-modules</code>) em cada aula — padrão canônico atual da skill <code>formato-curso-v3</code>.</p>
+<h2>Origem &amp; privacidade</h2>
+<p>O conteúdo foi extraído do canal ARCKHÉ AI.NCIA e <strong>reescrito</strong> em prosa didática — o site</p>
+<p><strong>não expõe nomes de membros</strong>. O dump bruto do Telegram (mensagens originais com autores)</p>
+<p>é mantido <strong>apenas localmente</strong> e não faz parte deste repositório público.</p>
+<p>---</p>
+<p>Parte do ecossistema <strong><a href="https://arckhe">ARCKHÉ AI</a></strong>.</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-ncia">arckhe-ncia</a></div>
+</body>
+</html>
