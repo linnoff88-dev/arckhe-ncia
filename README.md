@@ -1,4 +1,6 @@
 # ARCKHÉ AI.NCIA — o caderno do canal, virado curso
+[![ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ncia/)
+
 
 Curso de **leitura editorial** montado a partir do canal de Telegram **ARCKHÉ AI.NCIA**:
 27 tópicos reorganizados em 6 trilhas sobre a parte que a máquina não faz por você —
